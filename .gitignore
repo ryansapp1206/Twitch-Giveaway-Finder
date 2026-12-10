@@ -9,3 +9,6 @@ __pycache__/
 
 # Local data
 *.db
+
+# Redeemer browser profile (logged-in session)
+browser-profile/
